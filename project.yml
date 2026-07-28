@@ -1,0 +1,46 @@
+# 个人项目元信息（由 ProjectScanner 扫描入库到 ma_project）
+# notes 全文来自同目录 notes.md（按 ## 节切入 ma_chunk）
+slug: rednote-crawler
+name: REDnote-crawler
+nature: personal
+company:
+type: python-app
+status: finished
+role: 全栈开发
+start_date: "2025-12"
+end_date: "2025-12"
+summary: 小红书热帖爬虫与分析工具。基于 Playwright 浏览器自动化，按关键词搜索小红书热帖，爬取帖子内容、图片、评论，支持 MySQL + MinIO 存储、Flask REST API 查询导出、LLM 智能内容分析（GLM）。
+highlights:
+  - Playwright 浏览器自动化爬虫：自动登录→搜索→筛选图文+最多评论→提取帖子链接→详情页数据抓取
+  - 完整数据管道：MySQL 存储结构化数据（关键词/帖子/图片/话题/评论），MinIO 存储图片
+  - Flask REST API：爬取任务触发、结果查询、CSV/JSON 数据导出、基础统计分析
+  - LLM 内容分析（GLM-4.7-Flash）：支持内容总结、关键词提取、情感分析、趋势洞察
+  - 增量爬取：24h 内已爬过的帖子自动跳过，避免重复下载
+  - 安全加固：凭据通过 .env 环境变量配置，无硬编码密码
+tech_stack:
+  - Python 3.9+
+  - Playwright（浏览器自动化，反爬虫绕过）
+  - Flask（REST API）
+  - MySQL（结构化数据存储）
+  - MinIO（图片对象存储）
+  - GLM-4.7-Flash（LLM 内容分析）
+  - python-dotenv（环境变量管理）
+  - openai SDK（GLM 兼容端点调用）
+links:
+  - name: 小红书
+    url: https://www.xiaohongshu.com
+tags:
+  - Python
+  - 爬虫
+  - 小红书
+  - Playwright
+  - Flask
+  - MySQL
+  - MinIO
+  - LLM 分析
+  - 数据采集
+  - REST API
+cover: ""
+source_indexable: 0
+sort: 0
+enabled: true

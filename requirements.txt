@@ -1,0 +1,18 @@
+# 爬虫依赖
+playwright==1.41.2
+
+# MinIO 依赖
+minio==7.2.9
+
+# MySQL 依赖
+mysql-connector-python==8.3.0
+
+# Flask API 依赖
+flask==3.0.2
+
+# LLM 分析依赖
+openai>=1.0.0
+
+# 其他依赖
+python-dotenv==1.0.0
+requests==2.31.0
